@@ -355,11 +355,9 @@ A Bloom filter is a **space-efficient probabilistic data structure** that tells 
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/url-deduplication-system.git
+git clone https://github.com/harshmishra21/url-deduplication-system.git
 cd url-deduplication-system
 ```
-
-> Replace `YOUR_USERNAME` with your actual GitHub username.
 
 **2. (Optional) Create a virtual environment**
 
@@ -595,10 +593,16 @@ engine = DeduplicationEngine(
 
 ---
 
-## 📄 License
+## 🔗 GitHub Repository
 
-This project is created for educational purposes as part of a System Design course.
+**[https://github.com/harshmishra21/url-deduplication-system](https://github.com/harshmishra21/url-deduplication-system)**
+
+```bash
+git clone https://github.com/harshmishra21/url-deduplication-system.git
+```
 
 ---
 
-> **Note:** Replace `YOUR_USERNAME` in the clone URL with your actual GitHub username before submitting.
+## 📄 License
+
+This project is created for educational purposes as part of a System Design course.
